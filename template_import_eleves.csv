@@ -1,0 +1,4 @@
+Prénom,Nom,Genre (M/F),Date de naissance (AAAA-MM-JJ),Téléphone élève,Adresse,Classe,Email parent *,Prénom parent,Nom parent,Téléphone parent
+Ahmed,Alami,M,2010-05-15,0612345678,"123 Rue Hassan II, Casablanca",6ème A,parent.alami@example.com,Fatima,Alami,0612345679
+Sara,Benani,F,2011-08-22,0698765432,"456 Avenue Mohammed V, Rabat",5ème B,parent.benani@example.com,Mohammed,Benani,0698765433
+Youssef,El Idrissi,M,2010-12-10,,,6ème A,parent.elidrissi@example.com,,,
